@@ -146,8 +146,7 @@ function sbek_social_icon_name( string $platform ): string {
 }
 
 /**
- * Lower-case platform label => brand icon name (also passed to the Sbek Theme
- * page JS so the row icon updates while typing).
+ * Lower-case platform label => brand icon name.
  *
  * @return array<string,string>
  */

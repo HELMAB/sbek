@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Sbek 1.0.1\n"
+"Project-Id-Version: Sbek 1.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/sbek\n"
-"POT-Creation-Date: 2026-11-04T02:17:09+00:00\n"
+"POT-Creation-Date: 2026-12-07T21:33:09+00:00\n"
 "PO-Revision-Date: 2026-11-02T03:32:41+00:00\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Khmer\n"
@@ -16,35 +16,35 @@ msgstr ""
 
 #. Theme Name of the theme
 #. Author of the theme
-#: style.css
+#: style.css:2 style.css:4
 msgid "Sbek"
 msgstr ""
 
 #. Theme URI of the theme
-#: style.css
+#: style.css:3
 msgid "https://github.com/HELMAB/sbek"
 msgstr ""
 
 #. Description of the theme
-#: style.css
+#: style.css:6
 msgid ""
 "Khmer-first news theme. A fast classic theme for news sites: hero grid, "
 "video and colored category blocks, breaking-news ticker, infinite-scroll "
 "archives with a list/grid switch, and a clean article page with a Khmer word-"
-"break toggle. The Sbek Theme page (under Appearance) sets the logo, brand "
-"colors, 11 self-hosted Khmer fonts, homepage sections, contact details and "
-"social links. About 10 KB of CSS and 6 KB of JavaScript (gzipped), no "
+"break toggle. The Customizer sets the logo, brand colors, 11 self-hosted "
+"Khmer fonts, homepage sections, contact details and social links, with a "
+"live preview. About 10 KB of CSS and 6 KB of JavaScript (gzipped), no "
 "jQuery; built with Tailwind CSS v4 and vanilla JS."
 msgstr ""
 "ស្បែកព័ត៌មានដែលផ្ដោតលើភាសាខ្មែរ។ ស្បែកបុរាណដែលលឿនសម្រាប់គេហទំព័រព័ត៌មាន៖ ក្រឡាអត្ថបទលេចធ្លោ "
 "ប្លុកវីដេអូ និងប្លុកប្រភេទតាមពណ៌ ខ្សែព័ត៌មានទាន់ហេតុការណ៍ ទំព័របណ្ណសាររំកិលមិនចេះចប់ដែលប្ដូរបញ្ជី/"
-"ក្រឡាបាន និងទំព័រអត្ថបទស្អាតដែលអាចបង្ហាញចន្លោះពាក្យខ្មែរ។ ទំព័រ Sbek Theme (ក្រោម រូបរាង) "
+"ក្រឡាបាន និងទំព័រអត្ថបទស្អាតដែលអាចបង្ហាញចន្លោះពាក្យខ្មែរ។ កម្មវិធីប្ដូរតាមបំណង (Customizer) "
 "កំណត់ឡូហ្គោ ពណ៌ម៉ាក ពុម្ពអក្សរខ្មែរ ១១ ដែលផ្ទុកលើគេហទំព័រផ្ទាល់ ផ្នែកទំព័រដើម ព័ត៌មានទំនាក់ទំនង "
-"និងតំណបណ្តាញសង្គម។ CSS ប្រហែល 10 KB និង JavaScript 6 KB (gzip) គ្មាន jQuery "
-"បង្កើតដោយ Tailwind CSS v4 និង JavaScript សុទ្ធ។"
+"និងតំណបណ្តាញសង្គម ដោយមានការមើលជាមុនផ្ទាល់។ CSS ប្រហែល 10 KB និង JavaScript 6 KB "
+"(gzip) គ្មាន jQuery បង្កើតដោយ Tailwind CSS v4 និង JavaScript សុទ្ធ។"
 
 #. Author URI of the theme
-#: style.css
+#: style.css:5
 msgid "https://github.com/HELMAB"
 msgstr ""
 
@@ -92,8 +92,7 @@ msgstr "បានបិទការផ្ដល់មតិ។"
 msgid "Privacy Policy"
 msgstr "គោលការណ៍ភាពឯកជន"
 
-#: footer.php:35 inc/admin/theme-options.php:1123
-#: inc/admin/theme-options.php:1124
+#: footer.php:35 inc/customizer.php:324
 msgid "Address"
 msgstr "អាសយដ្ឋាន"
 
@@ -111,11 +110,11 @@ msgstr "ជួបគ្នានៅបណ្តាញសង្គម"
 msgid "%s (opens in a new tab)"
 msgstr "%s (បើកក្នុងផ្ទាំងថ្មី)"
 
-#: footer.php:82 inc/admin/theme-options.php:1108
+#: footer.php:82
 msgid "Contact"
 msgstr "ទំនាក់ទំនង"
 
-#: footer.php:101 inc/admin/theme-options.php:919
+#: footer.php:101 inc/customizer.php:127
 msgid "Footer"
 msgstr "បាតទំព័រ"
 
@@ -144,14 +143,6 @@ msgstr "ព័ត៌មានទាន់ហេតុការណ៍"
 msgid "Pause the breaking-news ticker"
 msgstr "ផ្អាកខ្សែព័ត៌មានទាន់ហេតុការណ៍"
 
-#: inc/admin/design-reset.php:19
-msgid "You do not have permission to do this."
-msgstr "អ្នកមិនមានសិទ្ធិធ្វើសកម្មភាពនេះទេ។"
-
-#: inc/admin/design-reset.php:73
-msgid "Cancel"
-msgstr "បោះបង់"
-
 #: inc/admin/term-meta.php:54
 msgid "Accent color"
 msgstr "ពណ៌សម្គាល់"
@@ -164,7 +155,7 @@ msgstr ""
 "ប្រើសម្រាប់ស្លាក ក្បាលផ្នែក និងសញ្ញាព្រួញ។ ពេលធីក \"ប្រើពណ៌ម៉ាក\" ប្រភេទនេះនឹងប្រើពណ៌ម៉ាក "
 "ទោះបីពណ៌ម៉ាកត្រូវបានប្ដូរនៅពេលក្រោយក៏ដោយ។"
 
-#: inc/admin/term-meta.php:62 inc/admin/theme-options.php:1031
+#: inc/admin/term-meta.php:62
 msgid "Homepage position"
 msgstr "ទីតាំងលើទំព័រដើម"
 
@@ -185,567 +176,9 @@ msgstr ""
 msgid "Use the brand color"
 msgstr "ប្រើពណ៌ម៉ាក"
 
-#: inc/admin/term-meta.php:180 inc/admin/theme-options.php:1030
+#: inc/admin/term-meta.php:180
 msgid "Color"
 msgstr "ពណ៌"
-
-#. translators: %s: submitted value.
-#: inc/admin/theme-options.php:179
-#, php-format
-msgid "Contact email: “%s” is not a valid email address."
-msgstr "អ៊ីមែលទំនាក់ទំនង៖ “%s” មិនមែនជាអាសយដ្ឋានអ៊ីមែលត្រឹមត្រូវទេ។"
-
-#. translators: %s: submitted URL.
-#: inc/admin/theme-options.php:186
-#, php-format
-msgid "Social link “%s” is not a valid http(s) address."
-msgstr "តំណបណ្តាញសង្គម “%s” មិនមែនជាអាសយដ្ឋាន http(s) ត្រឹមត្រូវទេ។"
-
-#. translators: 1: width, 2: height in pixels.
-#: inc/admin/theme-options.php:208
-#, php-format
-msgid ""
-"Site icon not changed: the image is %1$d×%2$dpx, but it must be square and "
-"at least 512×512px."
-msgstr ""
-"មិនបានប្ដូររូបតំណាងគេហទំព័រទេ៖ រូបភាពមានទំហំ %1$d×%2$dpx ប៉ុន្តែវាត្រូវតែជាការ៉េ និងយ៉ាងហោចណាស់ "
-"512×512px។"
-
-#. translators: 1: year, 2: site name.
-#: inc/admin/theme-options.php:263
-#, php-format
-msgid "© %1$s %2$s. All rights reserved."
-msgstr "© រក្សាសិទ្ធិគ្រប់យ៉ាងដោយ %2$s ឆ្នាំ%1$s"
-
-#: inc/admin/theme-options.php:285
-msgid "General"
-msgstr "ទូទៅ"
-
-#: inc/admin/theme-options.php:286
-msgid "Design"
-msgstr "រចនាបថ"
-
-#: inc/admin/theme-options.php:287
-msgid "Homepage"
-msgstr "ទំព័រដើម"
-
-#: inc/admin/theme-options.php:288
-msgid "Contact & Footer"
-msgstr "ទំនាក់ទំនង និងបាតទំព័រ"
-
-#: inc/admin/theme-options.php:289
-msgid "Social"
-msgstr "បណ្តាញសង្គម"
-
-#: inc/admin/theme-options.php:297
-msgid "You do not have permission to change these settings."
-msgstr "អ្នកមិនមានសិទ្ធិផ្លាស់ប្ដូរការកំណត់ទាំងនេះទេ។"
-
-#: inc/admin/theme-options.php:399 inc/admin/theme-options.php:400
-#: inc/admin/theme-options.php:759
-msgid "Sbek Theme"
-msgstr "Sbek Theme"
-
-#: inc/admin/theme-options.php:436
-msgid "Select image"
-msgstr "ជ្រើសរើសរូបភាព"
-
-#: inc/admin/theme-options.php:437
-msgid "Use this image"
-msgstr "ប្រើរូបភាពនេះ"
-
-#. translators: 1: width, 2: height in pixels.
-#: inc/admin/theme-options.php:440
-#, php-format
-msgid ""
-"This image is %1$d×%2$dpx. The site icon must be square and at least "
-"512×512px, so it will not be saved."
-msgstr ""
-"រូបភាពនេះមានទំហំ %1$d×%2$dpx។ រូបតំណាងគេហទំព័រត្រូវតែជាការ៉េ និងយ៉ាងហោចណាស់ 512×512px "
-"ដូច្នេះវានឹងមិនត្រូវបានរក្សាទុកទេ។"
-
-#. translators: %s: field label.
-#: inc/admin/theme-options.php:551
-#, php-format
-msgid "%s (hex)"
-msgstr "%s (hex)"
-
-#. translators: %s: field label.
-#: inc/admin/theme-options.php:552 inc/admin/theme-options.php:1073
-msgid "Reset"
-msgstr "កំណត់ឡើងវិញ"
-
-#: inc/admin/theme-options.php:612
-msgid "Replace"
-msgstr "ប្ដូរ"
-
-#: inc/admin/theme-options.php:616 inc/admin/theme-options.php:674
-msgid "Remove"
-msgstr "លុបចេញ"
-
-#: inc/admin/theme-options.php:633
-msgid "Add"
-msgstr "បន្ថែម"
-
-#: inc/admin/theme-options.php:648
-msgid "Label (e.g. Newsroom)"
-msgstr "ស្លាក (ឧ. បន្ទប់ព័ត៌មាន)"
-
-#: inc/admin/theme-options.php:652
-msgid "Platform (e.g. Facebook)"
-msgstr "បណ្តាញ (ឧ. Facebook)"
-
-#: inc/admin/theme-options.php:661
-msgid "Move up"
-msgstr "ផ្លាស់ឡើងលើ"
-
-#: inc/admin/theme-options.php:664
-msgid "Move down"
-msgstr "ផ្លាស់ចុះក្រោម"
-
-#: inc/admin/theme-options.php:705
-msgid "You do not have permission to access this page."
-msgstr "អ្នកមិនមានសិទ្ធិចូលមើលទំព័រនេះទេ។"
-
-#: inc/admin/theme-options.php:760
-msgid ""
-"Everything your site shows outside of articles — identity, design, homepage "
-"sections, contact details and social links — in one place."
-msgstr ""
-"អ្វីៗទាំងអស់ដែលគេហទំព័ររបស់អ្នកបង្ហាញក្រៅពីអត្ថបទ — អត្តសញ្ញាណ រចនាបថ ផ្នែកទំព័រដើម "
-"ព័ត៌មានទំនាក់ទំនង និងតំណបណ្តាញសង្គម — នៅកន្លែងតែមួយ។"
-
-#: inc/admin/theme-options.php:765
-msgid "View site"
-msgstr "មើលគេហទំព័រ"
-
-#: inc/admin/theme-options.php:767 inc/admin/theme-options.php:1163
-msgid "Save changes"
-msgstr "រក្សាទុកការផ្លាស់ប្ដូរ"
-
-#: inc/admin/theme-options.php:775
-msgid "Sbek Theme settings saved."
-msgstr "បានរក្សាទុកការកំណត់ Sbek Theme។"
-
-#: inc/admin/theme-options.php:786
-msgid "Some values were not saved:"
-msgstr "តម្លៃខ្លះមិនត្រូវបានរក្សាទុកទេ៖"
-
-#: inc/admin/theme-options.php:796
-msgid "Design reset to the default colors and fonts."
-msgstr "បានកំណត់រចនាបថឡើងវិញទៅពណ៌ និងពុម្ពអក្សរលំនាំដើម។"
-
-#: inc/admin/theme-options.php:806
-msgid "Sbek Theme sections"
-msgstr "ផ្នែកនៃ Sbek Theme"
-
-#: inc/admin/theme-options.php:820
-msgid "Site identity"
-msgstr "អត្តសញ្ញាណគេហទំព័រ"
-
-#: inc/admin/theme-options.php:820
-msgid ""
-"The name and tagline shown in browser tabs, search results and the footer. "
-"These are WordPress's own settings (also under Settings → General); saving "
-"here changes them there too."
-msgstr ""
-"ឈ្មោះ និងពាក្យស្លោកដែលបង្ហាញលើផ្ទាំងកម្មវិធីរុករក លទ្ធផលស្វែងរក និងបាតទំព័រ។ "
-"ទាំងនេះជាការកំណត់របស់ WordPress ផ្ទាល់ (មាននៅ ការកំណត់ → ទូទៅ ផងដែរ) "
-"ការរក្សាទុកនៅទីនេះនឹងផ្លាស់ប្ដូរវានៅទីនោះដែរ។"
-
-#: inc/admin/theme-options.php:823
-msgid "Site title"
-msgstr "ឈ្មោះគេហទំព័រ"
-
-#: inc/admin/theme-options.php:824
-msgid "Tagline"
-msgstr "ពាក្យស្លោក"
-
-#: inc/admin/theme-options.php:830
-msgid "Branding"
-msgstr "ម៉ាកយីហោ"
-
-#: inc/admin/theme-options.php:830
-msgid ""
-"Logo for the header and footer, and the browser/app icon. Both are WordPress "
-"settings, also editable under Appearance → Customize → Site Identity."
-msgstr ""
-"ឡូហ្គោសម្រាប់ផ្នែកខាងលើ និងបាតទំព័រ និងរូបតំណាងកម្មវិធីរុករក/កម្មវិធី។ ទាំងពីរជាការកំណត់របស់ "
-"WordPress ដែលអាចកែបាននៅ រូបរាង → ប្ដូរតាមបំណង → អត្តសញ្ញាណគេហទំព័រ ផងដែរ។"
-
-#: inc/admin/theme-options.php:833
-msgid "Logo"
-msgstr "ឡូហ្គោ"
-
-#: inc/admin/theme-options.php:834
-msgid "Choose a logo"
-msgstr "ជ្រើសរើសឡូហ្គោ"
-
-#: inc/admin/theme-options.php:834
-msgid "PNG or JPG, square works best"
-msgstr "PNG ឬ JPG រាងការ៉េល្អបំផុត"
-
-#: inc/admin/theme-options.php:838
-msgid "Site icon"
-msgstr "រូបតំណាងគេហទំព័រ"
-
-#: inc/admin/theme-options.php:839
-msgid "Choose an icon"
-msgstr "ជ្រើសរើសរូបតំណាង"
-
-#: inc/admin/theme-options.php:839
-msgid "Square, at least 512×512px"
-msgstr "រាងការ៉េ យ៉ាងហោចណាស់ 512×512px"
-
-#: inc/admin/theme-options.php:889
-msgid "Live preview"
-msgstr "មើលជាមុនផ្ទាល់"
-
-#: inc/admin/theme-options.php:909
-msgid "Subscribe"
-msgstr "ចុះឈ្មោះ"
-
-#: inc/admin/theme-options.php:914
-msgid "Colors"
-msgstr "ពណ៌"
-
-#: inc/admin/theme-options.php:914
-msgid ""
-"Text on these colors switches between white and dark automatically, so it "
-"always stays readable."
-msgstr "អក្សរលើពណ៌ទាំងនេះប្ដូររវាងពណ៌ស និងពណ៌ខ្មៅដោយស្វ័យប្រវត្តិ ដើម្បីឱ្យអានបានស្រួលជានិច្ច។"
-
-#. translators: %s: category.
-#: inc/admin/theme-options.php:917 inc/admin/theme-options.php:1072
-msgid "Brand color"
-msgstr "ពណ៌ម៉ាក"
-
-#: inc/admin/theme-options.php:917
-msgid ""
-"Menu bar, buttons, ticker label, links and accents. The darker hover shade "
-"is derived from it."
-msgstr ""
-"របារម៉ឺនុយ ប៊ូតុង ស្លាកខ្សែព័ត៌មានរត់ តំណ និងចំណុចសម្គាល់។ ពណ៌ងងឹតពេលដាក់កណ្ដុរពីលើ "
-"ត្រូវបានគណនាចេញពីពណ៌នេះ។"
-
-#: inc/admin/theme-options.php:918
-msgid "Top bar"
-msgstr "របារខាងលើ"
-
-#: inc/admin/theme-options.php:918
-msgid "Logo bar on desktop and the menu bar on mobile."
-msgstr "របារឡូហ្គោលើកុំព្យូទ័រ និងរបារម៉ឺនុយលើទូរស័ព្ទ។"
-
-#: inc/admin/theme-options.php:919
-msgid "Footer background."
-msgstr "ផ្ទៃខាងក្រោយបាតទំព័រ។"
-
-#: inc/admin/theme-options.php:924
-msgid "Fonts"
-msgstr "ពុម្ពអក្សរ"
-
-#: inc/admin/theme-options.php:924
-msgid ""
-"Khmer fonts are hosted on this site (no Google requests); visitors only "
-"download the fonts you pick. Latin text (English, numbers) uses the Latin "
-"font."
-msgstr ""
-"ពុម្ពអក្សរខ្មែរត្រូវបានផ្ទុកលើគេហទំព័រនេះផ្ទាល់ (មិនស្នើទៅ Google ទេ) "
-"ហើយអ្នកទស្សនាទាញយកតែពុម្ពអក្សរដែលអ្នកជ្រើសរើសប៉ុណ្ណោះ។ អក្សរឡាតាំង (អង់គ្លេស លេខ) "
-"ប្រើពុម្ពអក្សរឡាតាំង។"
-
-#: inc/admin/theme-options.php:927
-msgid "Khmer body text"
-msgstr "អក្សរខ្មែរក្នុងអត្ថបទ"
-
-#: inc/admin/theme-options.php:928
-msgid "Khmer headings & menu"
-msgstr "ចំណងជើង និងម៉ឺនុយខ្មែរ"
-
-#: inc/admin/theme-options.php:929
-msgid "Latin text"
-msgstr "អក្សរឡាតាំង"
-
-#: inc/admin/theme-options.php:934
-msgid "Reset design"
-msgstr "កំណត់រចនាបថឡើងវិញ"
-
-#: inc/admin/theme-options.php:934
-msgid ""
-"Restore the original Sabay red, Battambang and Koulen. Only colors and fonts "
-"are reset; everything else in Sbek Theme stays as it is."
-msgstr ""
-"ស្ដារពណ៌ក្រហម Sabay និងពុម្ពអក្សរ Battambang និង Koulen ដើមវិញ។ មានតែពណ៌ "
-"និងពុម្ពអក្សរប៉ុណ្ណោះដែលត្រូវកំណត់ឡើងវិញ ចំណែកការកំណត់ផ្សេងទៀតក្នុង Sbek Theme នៅដដែល។"
-
-#: inc/admin/theme-options.php:938
-msgid "Reset design to defaults"
-msgstr "កំណត់រចនាបថទៅលំនាំដើមវិញ"
-
-#: inc/admin/theme-options.php:939
-msgid "Replace your colors and fonts with the defaults?"
-msgstr "ជំនួសពណ៌ និងពុម្ពអក្សររបស់អ្នកដោយលំនាំដើមឬ?"
-
-#: inc/admin/theme-options.php:940
-msgid "Yes, reset"
-msgstr "បាទ/ចាស កំណត់ឡើងវិញ"
-
-#: inc/admin/theme-options.php:942
-msgid ""
-"Your unsaved changes on other tabs will be lost. Save them first to keep "
-"them."
-msgstr ""
-"ការផ្លាស់ប្ដូរដែលមិនទាន់រក្សាទុកនៅផ្ទាំងផ្សេងទៀតនឹងបាត់បង់។ សូមរក្សាទុកវាជាមុនសិន "
-"ប្រសិនបើចង់រក្សាវាទុក។"
-
-#: inc/admin/theme-options.php:946
-msgid "The design already uses the defaults."
-msgstr "រចនាបថកំពុងប្រើលំនាំដើមរួចហើយ។"
-
-#: inc/admin/theme-options.php:955
-msgid "Sections"
-msgstr "ផ្នែក"
-
-#: inc/admin/theme-options.php:955
-msgid ""
-"Turn sections on or off. The hero grid always shows sticky posts (then the "
-"latest)."
-msgstr ""
-"បើក ឬបិទផ្នែកនានា។ ក្រឡាអត្ថបទលេចធ្លោតែងតែបង្ហាញអត្ថបទដែលបានខ្ទាស់ "
-"(បន្ទាប់មកអត្ថបទថ្មីបំផុត)។"
-
-#: inc/admin/theme-options.php:958
-msgid "Breaking-news ticker"
-msgstr "ខ្សែព័ត៌មានទាន់ហេតុការណ៍"
-
-#: inc/admin/theme-options.php:958
-msgid ""
-"Scrolling bar under the menu, on every page, with posts marked \"Breaking "
-"news\"."
-msgstr ""
-"របាររំកិលនៅក្រោមម៉ឺនុយលើគ្រប់ទំព័រ ដែលបង្ហាញអត្ថបទដែលបានសម្គាល់ថា \"ព័ត៌មានទាន់ហេតុការណ៍\"។"
-
-#: inc/admin/theme-options.php:959
-msgid "Video block"
-msgstr "ប្លុកវីដេអូ"
-
-#: inc/admin/theme-options.php:959
-msgid "Homepage block listing posts in the \"Video\" post format."
-msgstr "ប្លុកលើទំព័រដើម ដែលបង្ហាញអត្ថបទក្នុងទម្រង់ \"វីដេអូ\"។"
-
-#: inc/admin/theme-options.php:964
-msgid "Freshness"
-msgstr "ភាពថ្មី"
-
-#: inc/admin/theme-options.php:964
-msgid ""
-"Keep the ticker and the \"Popular\" lists current without editors having to "
-"untick old stories. 0 means no limit."
-msgstr ""
-"រក្សាខ្សែព័ត៌មាន និងបញ្ជី \"ពេញនិយម\" ឱ្យថ្មីជានិច្ច ដោយអ្នកកែសម្រួលមិនចាំបាច់ដោះធីកអត្ថបទចាស់។ 0 "
-"មានន័យថាគ្មានដែនកំណត់។"
-
-#: inc/admin/theme-options.php:969
-msgid "Breaking news shows for (hours)"
-msgstr "ព័ត៌មានទាន់ហេតុការណ៍បង្ហាញរយៈពេល (ម៉ោង)"
-
-#: inc/admin/theme-options.php:973
-msgid ""
-"A post marked \"Breaking news\" leaves the ticker this many hours after it "
-"was published."
-msgstr ""
-"អត្ថបទដែលសម្គាល់ថា \"ព័ត៌មានទាន់ហេតុការណ៍\" នឹងចេញពីខ្សែព័ត៌មាន បន្ទាប់ពីចុះផ្សាយបានចំនួនម៉ោងនេះ។"
-
-#: inc/admin/theme-options.php:979
-msgid "Popular articles from the last (days)"
-msgstr "អត្ថបទពេញនិយមក្នុងរយៈពេលចុងក្រោយ (ថ្ងៃ)"
-
-#: inc/admin/theme-options.php:983
-msgid "Only posts published in this window are ranked by their trending score."
-msgstr "មានតែអត្ថបទដែលចុះផ្សាយក្នុងរយៈពេលនេះប៉ុណ្ណោះ ដែលត្រូវបានចាត់ថ្នាក់តាមពិន្ទុនិយម។"
-
-#: inc/admin/theme-options.php:991
-msgid "Article page"
-msgstr "ទំព័រអត្ថបទ"
-
-#: inc/admin/theme-options.php:991
-msgid "What appears around the story itself."
-msgstr "អ្វីដែលបង្ហាញនៅជុំវិញអត្ថបទ។"
-
-#: inc/admin/theme-options.php:993
-msgid "Author byline"
-msgstr "ឈ្មោះអ្នកនិពន្ធ"
-
-#: inc/admin/theme-options.php:993
-msgid ""
-"Show \"By: <author>\" under the article, linking to the author's archive. "
-"Turn off if posts are published from a shared account."
-msgstr ""
-"បង្ហាញ \"ដោយ៖ <អ្នកនិពន្ធ>\" នៅក្រោមអត្ថបទ ដោយភ្ជាប់ទៅបណ្ណសាររបស់អ្នកនិពន្ធ។ បិទវា "
-"ប្រសិនបើអត្ថបទត្រូវបានចុះផ្សាយពីគណនីរួម។"
-
-#: inc/admin/theme-options.php:1008
-msgid "Category blocks"
-msgstr "ប្លុកប្រភេទ"
-
-#. translators: %d: maximum number of homepage blocks.
-#: inc/admin/theme-options.php:1011
-#, php-format
-msgid ""
-"Each category's accent color (badges, headers, arrows) and its homepage "
-"position. Positions 1, 2, 3… show categories as blocks in that order, up to "
-"%d; categories without posts are skipped."
-msgstr ""
-"ពណ៌សម្គាល់របស់ប្រភេទនីមួយៗ (ស្លាក ក្បាលផ្នែក សញ្ញាព្រួញ) និងទីតាំងលើទំព័រដើម។ ទីតាំង 1, 2, 3… "
-"បង្ហាញប្រភេទជាប្លុកតាមលំដាប់នោះ រហូតដល់ %d ប្លុក។ ប្រភេទដែលគ្មានអត្ថបទនឹងត្រូវរំលង។"
-
-#. translators: %d: maximum number of homepage blocks.
-#: inc/admin/theme-options.php:1021
-#, php-format
-msgid ""
-"No positions are set yet, so the homepage shows the first %d top-level "
-"categories that have posts, alphabetically. Give a category a position to "
-"choose them yourself."
-msgstr ""
-"មិនទាន់មានការកំណត់ទីតាំងនៅឡើយទេ ដូច្នេះទំព័រដើមបង្ហាញប្រភេទកម្រិតកំពូលដែលមានអត្ថបទ %d "
-"ដំបូងតាមលំដាប់អក្ខរក្រម។ ផ្ដល់ទីតាំងឱ្យប្រភេទ ដើម្បីជ្រើសរើសដោយខ្លួនឯង។"
-
-#: inc/admin/theme-options.php:1029 searchform.php:31
-msgid "Category"
-msgstr "ប្រភេទ"
-
-#. translators: %s: number of posts.
-#: inc/admin/theme-options.php:1047
-#, php-format
-msgid "%s post"
-msgid_plural "%s posts"
-msgstr[0] "អត្ថបទ %s"
-
-#: inc/admin/theme-options.php:1049
-msgid "Edit"
-msgstr "កែសម្រួល"
-
-#: inc/admin/theme-options.php:1054
-msgid "On homepage"
-msgstr "នៅលើទំព័រដើម"
-
-#: inc/admin/theme-options.php:1056
-msgid "Hidden: no posts yet"
-msgstr "លាក់៖ មិនទាន់មានអត្ថបទ"
-
-#. translators: %d: maximum number of homepage blocks.
-#: inc/admin/theme-options.php:1059
-#, php-format
-msgid "Hidden: only %d blocks are shown"
-msgstr "លាក់៖ បង្ហាញតែ %d ប្លុកប៉ុណ្ណោះ"
-
-#. translators: %s: category.
-#: inc/admin/theme-options.php:1071
-#, php-format
-msgid "Color for %s"
-msgstr "ពណ៌សម្រាប់ %s"
-
-#: inc/admin/theme-options.php:1073
-msgid "Follow the brand color again"
-msgstr "ប្រើពណ៌ម៉ាកវិញ"
-
-#. translators: %s: category.
-#: inc/admin/theme-options.php:1077
-#, php-format
-msgid "Homepage position for %s"
-msgstr "ទីតាំងលើទំព័រដើមសម្រាប់ %s"
-
-#: inc/admin/theme-options.php:1085
-msgid "No categories yet."
-msgstr "មិនទាន់មានប្រភេទនៅឡើយទេ។"
-
-#: inc/admin/theme-options.php:1085
-msgid "Add one"
-msgstr "បន្ថែមមួយ"
-
-#: inc/admin/theme-options.php:1089
-msgid "Elsewhere in WordPress"
-msgstr "កន្លែងផ្សេងទៀតក្នុង WordPress"
-
-#: inc/admin/theme-options.php:1089
-msgid "Site data that has its own dedicated screen."
-msgstr "ទិន្នន័យគេហទំព័រដែលមានទំព័រកំណត់ដាច់ដោយឡែក។"
-
-#: inc/admin/theme-options.php:1091
-msgid "Menus"
-msgstr "ម៉ឺនុយ"
-
-#: inc/admin/theme-options.php:1092
-msgid "Ad slots and sidebar widgets"
-msgstr "កន្លែងផ្សាយពាណិជ្ជកម្ម និងវិដជិតរបារចំហៀង"
-
-#: inc/admin/theme-options.php:1093
-msgid "Sticky posts (homepage hero)"
-msgstr "អត្ថបទខ្ទាស់ (ផ្នែកលេចធ្លោលើទំព័រដើម)"
-
-#: inc/admin/theme-options.php:1094
-msgid "Language, time zone and date format"
-msgstr "ភាសា តំបន់ម៉ោង និងទម្រង់កាលបរិច្ឆេទ"
-
-#: inc/admin/theme-options.php:1095
-msgid "Permalinks"
-msgstr "តំណអចិន្ត្រៃយ៍"
-
-#: inc/admin/theme-options.php:1104
-msgid "About"
-msgstr "អំពី"
-
-#: inc/admin/theme-options.php:1104
-msgid "Short description in the footer's \"About us\" column."
-msgstr "ការពិពណ៌នាខ្លីក្នុងជួរឈរ \"អំពីយើង\" នៃបាតទំព័រ។"
-
-#: inc/admin/theme-options.php:1105
-msgid "Description"
-msgstr "ការពិពណ៌នា"
-
-#: inc/admin/theme-options.php:1108
-msgid "Shown in the footer. Add as many phone numbers as you need."
-msgstr "បង្ហាញនៅបាតទំព័រ។ បន្ថែមលេខទូរស័ព្ទបានច្រើនតាមតម្រូវការ។"
-
-#: inc/admin/theme-options.php:1109
-msgid "Contact email"
-msgstr "អ៊ីមែលទំនាក់ទំនង"
-
-#: inc/admin/theme-options.php:1111
-msgid "Phone numbers"
-msgstr "លេខទូរស័ព្ទ"
-
-#: inc/admin/theme-options.php:1123
-msgid "Postal address for the footer."
-msgstr "អាសយដ្ឋានសម្រាប់បាតទំព័រ។"
-
-#: inc/admin/theme-options.php:1127
-msgid "Copyright line"
-msgstr "បន្ទាត់រក្សាសិទ្ធិ"
-
-#: inc/admin/theme-options.php:1127
-msgid "Leave empty for the default. You can use {year} and {site}."
-msgstr "ទុកទទេ ដើម្បីប្រើលំនាំដើម។ អ្នកអាចប្រើ {year} និង {site}។"
-
-#: inc/admin/theme-options.php:1128
-msgid "Copyright"
-msgstr "រក្សាសិទ្ធិ"
-
-#: inc/admin/theme-options.php:1136
-msgid "Social profiles"
-msgstr "គណនីបណ្តាញសង្គម"
-
-#: inc/admin/theme-options.php:1136
-msgid ""
-"Icons in the footer. Known platforms (Facebook, Instagram, YouTube, TikTok, "
-"Telegram, X, LinkedIn, WhatsApp) get their own icon."
-msgstr ""
-"រូបតំណាងនៅបាតទំព័រ។ បណ្តាញដែលស្គាល់ (Facebook, Instagram, YouTube, TikTok, "
-"Telegram, X, LinkedIn, WhatsApp) មានរូបតំណាងផ្ទាល់ខ្លួន។"
-
-#: inc/admin/theme-options.php:1162
-msgid "You have unsaved changes."
-msgstr "អ្នកមានការផ្លាស់ប្ដូរដែលមិនទាន់រក្សាទុក។"
 
 #: inc/block-editor.php:20 inc/block-editor.php:85
 msgid "Fact box"
@@ -889,6 +322,297 @@ msgstr "កំណត់សម្គាល់របស់និពន្ធនា
 msgid "Describe what was corrected or updated, and when."
 msgstr "ពិពណ៌នាអំពីអ្វីដែលបានកែតម្រូវ ឬធ្វើបច្ចុប្បន្នភាព និងនៅពេលណា។"
 
+#: inc/customizer.php:94
+msgid "Enter a valid email address, or leave the field empty."
+msgstr "សូមបញ្ចូលអាសយដ្ឋានអ៊ីមែលត្រឹមត្រូវ ឬទុកប្រអប់នេះឱ្យទទេ។"
+
+#. translators: %s: submitted URL.
+#: inc/customizer.php:112
+#, php-format
+msgid "“%s” is not a valid http(s) address."
+msgstr "“%s” មិនមែនជាអាសយដ្ឋាន http(s) ត្រឹមត្រូវទេ។"
+
+#: inc/customizer.php:125
+msgid "Brand color"
+msgstr "ពណ៌ម៉ាក"
+
+#: inc/customizer.php:125
+msgid ""
+"Menu bar, buttons, ticker label, links and accents. The darker hover shade "
+"is derived from it."
+msgstr ""
+"របារម៉ឺនុយ ប៊ូតុង ស្លាកខ្សែព័ត៌មានរត់ តំណ និងចំណុចសម្គាល់។ ពណ៌ងងឹតពេលដាក់កណ្ដុរពីលើ "
+"ត្រូវបានគណនាចេញពីពណ៌នេះ។"
+
+#: inc/customizer.php:126
+msgid "Top bar"
+msgstr "របារខាងលើ"
+
+#: inc/customizer.php:126
+msgid "Logo bar on desktop and the menu bar on mobile."
+msgstr "របារឡូហ្គោលើកុំព្យូទ័រ និងរបារម៉ឺនុយលើទូរស័ព្ទ។"
+
+#: inc/customizer.php:127
+msgid "Footer background."
+msgstr "ផ្ទៃខាងក្រោយបាតទំព័រ។"
+
+#: inc/customizer.php:149
+msgid "Fonts"
+msgstr "ពុម្ពអក្សរ"
+
+#: inc/customizer.php:150
+msgid ""
+"Khmer fonts are hosted on this site (no Google requests); visitors only "
+"download the fonts you pick. Latin text (English, numbers) uses the Latin "
+"font."
+msgstr ""
+"ពុម្ពអក្សរខ្មែរត្រូវបានផ្ទុកលើគេហទំព័រនេះផ្ទាល់ (មិនស្នើទៅ Google ទេ) "
+"ហើយអ្នកទស្សនាទាញយកតែពុម្ពអក្សរដែលអ្នកជ្រើសរើសប៉ុណ្ណោះ។ អក្សរឡាតាំង (អង់គ្លេស លេខ) "
+"ប្រើពុម្ពអក្សរឡាតាំង។"
+
+#: inc/customizer.php:165
+msgid "Khmer body text"
+msgstr "អក្សរខ្មែរក្នុងអត្ថបទ"
+
+#: inc/customizer.php:166
+msgid "Khmer headings & menu"
+msgstr "ចំណងជើង និងម៉ឺនុយខ្មែរ"
+
+#: inc/customizer.php:167
+msgid "Latin text"
+msgstr "អក្សរឡាតាំង"
+
+#: inc/customizer.php:187
+msgid "Theme Options"
+msgstr "ជម្រើសរចនាប័ទ្ម"
+
+#: inc/customizer.php:188
+msgid ""
+"Homepage sections, category blocks, articles, footer details and social "
+"links."
+msgstr "ផ្នែកទំព័រដើម ប្លុកប្រភេទ អត្ថបទ ព័ត៌មានបាតទំព័រ និងតំណបណ្តាញសង្គម។"
+
+#: inc/customizer.php:197
+msgid "Homepage sections"
+msgstr "ផ្នែកទំព័រដើម"
+
+#: inc/customizer.php:198
+msgid ""
+"Turn sections on or off. The hero grid always shows sticky posts (then the "
+"latest)."
+msgstr ""
+"បើក ឬបិទផ្នែកនានា។ ក្រឡាអត្ថបទលេចធ្លោតែងតែបង្ហាញអត្ថបទដែលបានខ្ទាស់ "
+"(បន្ទាប់មកអត្ថបទថ្មីបំផុត)។"
+
+#: inc/customizer.php:204
+msgid "Breaking-news ticker"
+msgstr "ខ្សែព័ត៌មានទាន់ហេតុការណ៍"
+
+#: inc/customizer.php:204
+msgid ""
+"Scrolling bar under the menu, on every page, with posts marked \"Breaking "
+"news\"."
+msgstr ""
+"របាររំកិលនៅក្រោមម៉ឺនុយលើគ្រប់ទំព័រ ដែលបង្ហាញអត្ថបទដែលបានសម្គាល់ថា \"ព័ត៌មានទាន់ហេតុការណ៍\"។"
+
+#: inc/customizer.php:205
+msgid "Video block"
+msgstr "ប្លុកវីដេអូ"
+
+#: inc/customizer.php:205
+msgid "Homepage block listing posts in the \"Video\" post format."
+msgstr "ប្លុកលើទំព័រដើម ដែលបង្ហាញអត្ថបទក្នុងទម្រង់ \"វីដេអូ\"។"
+
+#: inc/customizer.php:209
+msgid "Breaking news shows for (hours)"
+msgstr "ព័ត៌មានទាន់ហេតុការណ៍បង្ហាញរយៈពេល (ម៉ោង)"
+
+#: inc/customizer.php:209
+msgid ""
+"A post marked \"Breaking news\" leaves the ticker this many hours after it "
+"was published. 0 means no limit."
+msgstr ""
+"អត្ថបទដែលសម្គាល់ថា \"ព័ត៌មានទាន់ហេតុការណ៍\" ចេញពីខ្សែព័ត៌មាន បន្ទាប់ពីផ្សាយបានចំនួនម៉ោងនេះ។ 0 "
+"មានន័យថាគ្មានកំណត់។"
+
+#: inc/customizer.php:210
+msgid "Popular articles from the last (days)"
+msgstr "អត្ថបទពេញនិយមក្នុងរយៈពេលចុងក្រោយ (ថ្ងៃ)"
+
+#: inc/customizer.php:210
+msgid ""
+"Only posts published in this window are ranked by their trending score. 0 "
+"means no limit."
+msgstr ""
+"មានតែអត្ថបទដែលផ្សាយក្នុងរយៈពេលនេះទេ ដែលត្រូវបានចាត់ថ្នាក់តាមពិន្ទុពេញនិយម។ 0 "
+"មានន័យថាគ្មានកំណត់។"
+
+#: inc/customizer.php:217
+msgid "Articles"
+msgstr "អត្ថបទ"
+
+#: inc/customizer.php:218
+msgid "What appears around the story itself."
+msgstr "អ្វីដែលបង្ហាញនៅជុំវិញអត្ថបទ។"
+
+#: inc/customizer.php:223
+msgid "Author byline"
+msgstr "ឈ្មោះអ្នកនិពន្ធ"
+
+#: inc/customizer.php:223
+msgid ""
+"Show \"By: <author>\" under the article, linking to the author's archive. "
+"Turn off if posts are published from a shared account."
+msgstr ""
+"បង្ហាញ \"ដោយ៖ <អ្នកនិពន្ធ>\" នៅក្រោមអត្ថបទ ដោយភ្ជាប់ទៅបណ្ណសាររបស់អ្នកនិពន្ធ។ បិទវា "
+"ប្រសិនបើអត្ថបទត្រូវបានចុះផ្សាយពីគណនីរួម។"
+
+#: inc/customizer.php:265
+msgid "Footer & contact"
+msgstr "បាតទំព័រ និងទំនាក់ទំនង"
+
+#: inc/customizer.php:266
+msgid "Details shown in the footer."
+msgstr "ព័ត៌មានដែលបង្ហាញនៅបាតទំព័រ។"
+
+#: inc/customizer.php:278
+msgid "Description"
+msgstr "ការពិពណ៌នា"
+
+#: inc/customizer.php:279
+msgid "Short description in the footer's \"About us\" column."
+msgstr "ការពិពណ៌នាខ្លីក្នុងជួរឈរ \"អំពីយើង\" នៃបាតទំព័រ។"
+
+#: inc/customizer.php:289
+msgid "Contact email"
+msgstr "អ៊ីមែលទំនាក់ទំនង"
+
+#: inc/customizer.php:301
+msgid "Phone numbers"
+msgstr "លេខទូរស័ព្ទ"
+
+#: inc/customizer.php:303
+msgid "Add a phone number"
+msgstr "បន្ថែមលេខទូរស័ព្ទ"
+
+#: inc/customizer.php:306
+msgid "Label"
+msgstr "ស្លាក"
+
+#: inc/customizer.php:308
+msgid "Label (e.g. Newsroom)"
+msgstr "ស្លាក (ឧ. បន្ទប់ព័ត៌មាន)"
+
+#: inc/customizer.php:311
+msgid "Phone number"
+msgstr "លេខទូរស័ព្ទ"
+
+#: inc/customizer.php:325
+msgid "Postal address for the footer."
+msgstr "អាសយដ្ឋានសម្រាប់បាតទំព័រ។"
+
+#: inc/customizer.php:335
+msgid "Copyright line"
+msgstr "បន្ទាត់រក្សាសិទ្ធិ"
+
+#: inc/customizer.php:336
+msgid "Leave empty for the default. You can use {year} and {site}."
+msgstr "ទុកទទេ ដើម្បីប្រើលំនាំដើម។ អ្នកអាចប្រើ {year} និង {site}។"
+
+#: inc/customizer.php:346
+msgid "Social links"
+msgstr "តំណបណ្តាញសង្គម"
+
+#: inc/customizer.php:347
+msgid ""
+"Icons in the footer. Known platforms (Facebook, Instagram, YouTube, TikTok, "
+"Telegram, X, LinkedIn, WhatsApp) get their own icon."
+msgstr ""
+"រូបតំណាងនៅបាតទំព័រ។ បណ្តាញដែលស្គាល់ (Facebook, Instagram, YouTube, TikTok, "
+"Telegram, X, LinkedIn, WhatsApp) មានរូបតំណាងផ្ទាល់ខ្លួន។"
+
+#: inc/customizer.php:358
+msgid "Social profiles"
+msgstr "គណនីបណ្តាញសង្គម"
+
+#: inc/customizer.php:360
+msgid "Add a social link"
+msgstr "បន្ថែមតំណបណ្តាញសង្គម"
+
+#: inc/customizer.php:363
+msgid "Platform"
+msgstr "បណ្តាញ"
+
+#: inc/customizer.php:365
+msgid "Platform (e.g. Facebook)"
+msgstr "បណ្តាញ (ឧ. Facebook)"
+
+#: inc/customizer.php:369
+msgid "Profile URL"
+msgstr "URL គណនី"
+
+#. translators: %s: comma-separated category names.
+#: inc/customizer.php:409
+#, php-format
+msgid "On the homepage now: %s."
+msgstr "នៅលើទំព័រដើមឥឡូវ៖ %s។"
+
+#. translators: %d: maximum number of homepage blocks.
+#: inc/customizer.php:416
+#, php-format
+msgid ""
+"Each category's accent color (badges, headers, arrows) and its homepage "
+"position. Positions 1, 2, 3… show categories as blocks in that order, up to "
+"%d; categories without posts are skipped. Clear a color to follow the brand "
+"color."
+msgstr ""
+"ពណ៌សម្គាល់របស់ប្រភេទនីមួយៗ (ស្លាក ក្បាលផ្នែក ព្រួញ) និងទីតាំងរបស់វាលើទំព័រដើម។ ទីតាំង 1, 2, 3… "
+"បង្ហាញប្រភេទជាប្លុកតាមលំដាប់នោះ រហូតដល់ %d ប្លុក ហើយប្រភេទដែលគ្មានអត្ថបទត្រូវបានរំលង។ "
+"លុបពណ៌ចេញ ដើម្បីប្រើពណ៌ម៉ាក។"
+
+#: inc/customizer.php:420
+msgid "No categories yet. Add them under Posts → Categories."
+msgstr "មិនទាន់មានប្រភេទនៅឡើយ។ បន្ថែមវានៅ អត្ថបទ → ប្រភេទ។"
+
+#: inc/customizer.php:427
+msgid "Category blocks"
+msgstr "ប្លុកប្រភេទ"
+
+#. translators: %s: number of posts.
+#: inc/customizer.php:470
+#, php-format
+msgid "%s post"
+msgid_plural "%s posts"
+msgstr[0] "អត្ថបទ %s"
+
+#. translators: %s: category name.
+#: inc/customizer.php:483
+#, php-format
+msgid "Homepage position for %s"
+msgstr "ទីតាំងលើទំព័រដើមសម្រាប់ %s"
+
+#: inc/customizer/class-sbek-customize-repeater-control.php:50
+msgid "Move up"
+msgstr "ផ្លាស់ឡើងលើ"
+
+#: inc/customizer/class-sbek-customize-repeater-control.php:51
+msgid "Move down"
+msgstr "ផ្លាស់ចុះក្រោម"
+
+#: inc/customizer/class-sbek-customize-repeater-control.php:52
+msgid "Remove"
+msgstr "លុបចេញ"
+
+#. translators: 1: field label, 2: row number.
+#: inc/customizer/class-sbek-customize-repeater-control.php:54
+#, php-format
+msgid "%1$s, row %2$d"
+msgstr "%1$s ជួរទី %2$d"
+
+#: inc/customizer/class-sbek-customize-repeater-control.php:67
+msgid "Add"
+msgstr "បន្ថែម"
+
 #: inc/design.php:33
 msgid "Classic, very readable (default body)"
 msgstr "បុរាណ អានងាយស្រួល (លំនាំដើមសម្រាប់អត្ថបទ)"
@@ -960,6 +684,12 @@ msgstr "បង្ហាញម៉ឺនុយរងសម្រាប់ %s"
 msgid "More"
 msgstr "ច្រើនទៀត"
 
+#. translators: 1: year, 2: site name.
+#: inc/settings.php:237
+#, php-format
+msgid "© %1$s %2$s. All rights reserved."
+msgstr "© រក្សាសិទ្ធិគ្រប់យ៉ាងដោយ %2$s ឆ្នាំ%1$s"
+
 #: inc/setup.php:62
 msgid "Primary menu"
 msgstr "ម៉ឺនុយមេ"
@@ -1009,7 +739,7 @@ msgid "Breadcrumb"
 msgstr "ផ្លូវរុករក"
 
 #. translators: PHP date format for article dates on cards and article pages.
-#: inc/template-tags.php:164 single.php:68
+#: inc/template-tags.php:164 single.php:67
 msgctxt "post date format"
 msgid "l, j F Y H:i"
 msgstr "l, j F Y H:i"
@@ -1018,7 +748,6 @@ msgstr "l, j F Y H:i"
 msgid "Latest news"
 msgstr "ព័ត៌មានថ្មីៗ"
 
-#. translators: %s: search query.
 #: search.php:30
 #, php-format
 msgid "Search: %s"
@@ -1031,6 +760,10 @@ msgstr "ស្វែងរក៖"
 #: searchform.php:30 searchform.php:52
 msgid "Search news…"
 msgstr "ស្វែងរកព័ត៌មាន…"
+
+#: searchform.php:31
+msgid "Category"
+msgstr "ប្រភេទ"
 
 #: searchform.php:33
 msgid "All categories"
@@ -1047,31 +780,31 @@ msgstr[0] "លទ្ធផល %s"
 msgid "Latest articles"
 msgstr "អត្ថបទថ្មី"
 
-#: single.php:54
+#: single.php:53
 msgid "Sponsored content"
 msgstr "អត្ថបទឧបត្ថម្ភ"
 
 #. translators: %s: date and time of the last update.
-#: single.php:67
+#: single.php:66
 #, php-format
 msgid "Updated: %s"
 msgstr "បានធ្វើបច្ចុប្បន្នភាព៖ %s"
 
-#: single.php:78
+#: single.php:79
 msgid "Show word breaks"
 msgstr "ចន្លោះមិនឃើញ"
 
-#: single.php:93
+#: single.php:94
 msgid "Article pages"
 msgstr "ទំព័រអត្ថបទ"
 
 #. translators: %s: author name.
-#: single.php:105
+#: single.php:106
 #, php-format
 msgid "By: %s"
 msgstr "ដោយ៖ %s"
 
-#: single.php:114
+#: single.php:115
 msgid "Tags"
 msgstr "ពាក្យទាក់ទង"
 

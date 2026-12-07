@@ -65,7 +65,7 @@ if ( ! function_exists( 'sbek_term_description' ) ) {
 
 if ( ! function_exists( 'sbek_site_text' ) ) {
 	/**
-	 * A text setting from Sbek Theme in the current language.
+	 * A text setting from the Customizer in the current language.
 	 */
 	function sbek_site_text( string $key ): string {
 		return (string) sbek_site_setting( $key, '' );

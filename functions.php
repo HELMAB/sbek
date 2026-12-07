@@ -3,7 +3,7 @@
  * Sbek theme bootstrap.
  *
  * The theme is presentation only: templates, design settings (Appearance →
- * Sbek Theme), menus and widget areas. Non-design features — Khmer / English
+ * Customize), menus and widget areas. Non-design features — Khmer / English
  * URLs and translations, news fields, newsletter, sharing, SEO, analytics,
  * demo content — live in the Sbek Companion plugin, which hooks into the
  * actions and filters documented in CLAUDE.md. Without it the theme serves
@@ -14,7 +14,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SBEK_VERSION', '1.0.1' );
+define( 'SBEK_VERSION', '1.0.2' );
 define( 'SBEK_DIR', get_template_directory() );
 define( 'SBEK_URI', get_template_directory_uri() );
 
@@ -23,14 +23,14 @@ $sbek_modules = array(
 	'inc/language.php',
 	'inc/setup.php',
 	'inc/design.php',
+	'inc/settings.php',
+	'inc/customizer.php',
 	'inc/block-editor.php',
 	'inc/icons.php',
 	'inc/queries.php',
 	'inc/template-tags.php',
 
-	// wp-admin: settings page and category fields.
-	'inc/admin/theme-options.php',
-	'inc/admin/design-reset.php',
+	// wp-admin: category fields.
 	'inc/admin/term-meta.php',
 
 	// Public site.

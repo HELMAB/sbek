@@ -18,7 +18,10 @@ function sbek_asset_version( string $relative_path ): string {
 }
 
 function sbek_enqueue_assets(): void {
-	wp_enqueue_style( 'sbek-main', SBEK_URI . '/assets/css/main.css', array(), sbek_asset_version( 'assets/css/main.css' ) );
+	// Two stylesheets, both enqueued with wp_enqueue_style(): the Khmer @font-face
+	// rules, then the theme's styles.
+	wp_enqueue_style( 'sbek-fonts', SBEK_URI . '/assets/css/fonts.css', array(), sbek_asset_version( 'assets/css/fonts.css' ) );
+	wp_enqueue_style( 'sbek-main', SBEK_URI . '/assets/css/main.css', array( 'sbek-fonts' ), sbek_asset_version( 'assets/css/main.css' ) );
 
 	wp_enqueue_script(
 		'sbek-theme',

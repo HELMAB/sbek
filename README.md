@@ -30,7 +30,7 @@ WordPress 6.5+, PHP 8.0+, Node 20+ (build only).
 
 ```bash
 cd wp-content/themes/sbek
-nvm use && npm install && npm run build && npm run build:admin
+nvm use && npm install && npm run build
 wp theme activate sbek
 git clone https://github.com/HELMAB/sbek-companion ../../plugins/sbek-companion
 wp plugin activate sbek-companion   # optional: bilingual + plugin features
@@ -39,13 +39,13 @@ wp option update WPLANG km
 ```
 
 Then:
-1. Open **Appearance → Sbek Theme** and work through the tabs: logo and icon, brand colors and fonts (Design), homepage sections, category colors and order, contact details, socials. With the plugin: English texts, share image, newsletter, analytics, demo content.
+1. Open **Appearance → Customize**: logo and icon (Site Identity), brand colors (Colors), Khmer and Latin fonts (Fonts), and under **Theme Options** the homepage sections, category colors and order, byline, contact details and socials. With the plugin, **Settings → Sbek Companion** holds the English texts, share image, newsletter, analytics, security and demo content.
 2. Build the menus under **Appearance → Menus** (*Primary menu* and *Footer links*; with the plugin also the *(English)* locations). If the newsletter is on, make sure the site can send email.
 3. Put ad code into the *Ad:* widget areas, if you use ads.
 
 ### Demo content (plugin)
 
-Use **Appearance → Sbek Theme → Tools → Import demo content** (with a progress bar; **Remove demo content** undoes it), or:
+Use **Settings → Sbek Companion → Tools → Import demo content** (with a progress bar; **Remove demo content** undoes it), or:
 
 ```bash
 wp sbek demo import       # categories, ~140 posts, images, menus, widgets, settings, permalinks
@@ -53,13 +53,12 @@ wp sbek demo reset --yes  # removes exactly what import created
 wp sbek demo status
 ```
 
-To go back to the original colors and fonts, use **Appearance → Sbek Theme → Design → Reset design to defaults**.
+To go back to the original colors, use each color's **Default** button under **Appearance → Customize → Colors**.
 
 ## Development
 
 ```bash
-npm run watch          # front-end CSS
-npm run watch:admin    # admin CSS
+npm run watch          # front-end CSS (fonts.css, editor.css and customize-controls.css are hand-written)
 bin/release.sh         # checks + WordPress.org zip in dist/
 ```
 

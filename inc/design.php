@@ -1,6 +1,6 @@
 <?php
 /**
- * Design settings (Sbek Theme → Design): brand colors and fonts.
+ * Design settings (Appearance → Customize → Colors / Fonts): brand colors and fonts.
  *
  * The stylesheet stays static; these settings only override a handful of CSS
  * custom properties in a tiny inline <style> (see sbek_design_css()). Every
@@ -8,7 +8,7 @@
  * whitelist below — so no free text ever reaches the page.
  *
  * Fonts are self-hosted Khmer subsets (assets/fonts/, SIL OFL). All of them
- * are declared with @font-face in assets/css/src/fonts.css, but browsers only
+ * are declared with @font-face in assets/css/fonts.css, but browsers only
  * download a font file once text actually uses it, so offering more fonts
  * costs visitors nothing.
  *
@@ -243,7 +243,7 @@ function sbek_design_head(): void {
 add_action( 'wp_head', 'sbek_design_head', 1 );
 
 /**
- * The @font-face rules for one family, taken from assets/css/src/fonts.css
+ * The @font-face rules for one family, taken from assets/css/fonts.css
  * (the single source of truth for the font files) with absolute URLs, for
  * pages that don't load main.css (the Sbek Companion login screen uses it).
  *
@@ -251,7 +251,7 @@ add_action( 'wp_head', 'sbek_design_head', 1 );
  * @return string CSS ('' if the family isn't declared).
  */
 function sbek_font_face_css( string $family ): string {
-	$file = SBEK_DIR . '/assets/css/src/fonts.css';
+	$file = SBEK_DIR . '/assets/css/fonts.css';
 	$css  = is_readable( $file ) ? (string) file_get_contents( $file ) : ''; // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- local theme file.
 
 	if ( '' === $css || ! preg_match_all( '/@font-face\s*\{[^}]*\}/', $css, $matches ) ) {

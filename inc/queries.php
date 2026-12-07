@@ -258,7 +258,7 @@ function sbek_get_related_posts( int $post_id, int $limit = 12 ): array {
 /**
  * Posts flagged "Breaking" (post meta `_sbek_is_breaking`, set by the Sbek
  * Companion plugin) for the header ticker; none → no ticker. A flag expires
- * `breaking_hours` (Sbek Theme → Homepage) after publication, so stale
+ * `breaking_hours` (Customize → Theme Options → Homepage sections) after publication, so stale
  * stories leave the ticker on their own (a 5-minute cache hint keeps that
  * close to on time).
  *
@@ -297,7 +297,9 @@ function sbek_get_breaking_posts( int $limit = 5 ): array {
  * @return WP_Term[]
  */
 function sbek_get_home_categories( int $limit = SBEK_HOME_BLOCK_LIMIT ): array {
-	$ordered = get_terms(
+	// Customizer preview: unsaved positions exist only as filtered term meta,
+	// which a SQL meta_query can't see, so sort in PHP instead.
+	$ordered = is_customize_preview() ? sbek_preview_home_categories( $limit ) : get_terms(
 		array(
 			'taxonomy'   => 'category',
 			'hide_empty' => true,
@@ -331,4 +333,37 @@ function sbek_get_home_categories( int $limit = SBEK_HOME_BLOCK_LIMIT ): array {
 	);
 
 	return is_wp_error( $fallback ) ? array() : $fallback;
+}
+
+/**
+ * sbek_get_home_categories() for the Customizer preview: positions read with
+ * get_term_meta(), so values not yet published are used.
+ *
+ * @param int $limit Maximum number of blocks.
+ * @return WP_Term[]
+ */
+function sbek_preview_home_categories( int $limit ): array {
+	$terms = get_terms(
+		array(
+			'taxonomy'   => 'category',
+			'hide_empty' => true,
+		)
+	);
+
+	if ( is_wp_error( $terms ) ) {
+		return array();
+	}
+
+	$positions = array();
+	foreach ( $terms as $term ) {
+		$position = absint( get_term_meta( $term->term_id, 'sbek_home_order', true ) );
+		if ( $position ) {
+			$positions[ $term->term_id ] = $position;
+		}
+	}
+
+	$terms = array_filter( $terms, static fn( WP_Term $term ): bool => isset( $positions[ $term->term_id ] ) );
+	usort( $terms, static fn( WP_Term $a, WP_Term $b ): int => $positions[ $a->term_id ] <=> $positions[ $b->term_id ] );
+
+	return array_slice( $terms, 0, $limit );
 }

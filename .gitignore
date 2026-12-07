@@ -6,8 +6,6 @@ yarn-error.log*
 
 # Compiled CSS
 assets/css/main.css
-assets/css/admin.css
-assets/css/editor.css
 
 # OS generated files
 .DS_Store

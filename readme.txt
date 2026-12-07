@@ -32,9 +32,9 @@ Sbek is a classic WordPress theme for news sites, designed for Khmer and equally
 * About 10 KB of CSS and 6 KB of JavaScript (gzipped), with no jQuery.
 * Skip link, visible focus styles, a pausable carousel and ticker, announced feed updates and reduced-motion support.
 
-**One settings page**
+**Set up in the Customizer**
 
-*Appearance > Sbek Theme* sets the logo and site icon, brand colors and fonts (with a live preview), homepage sections, category colors and order, contact details, the copyright line and social links.
+*Appearance > Customize* sets everything with a live preview: logo and site icon (Site Identity), brand, top-bar and footer colors (Colors), Khmer and Latin fonts (Fonts), and under *Theme Options* the homepage sections, category colors and order, the article byline, contact details, the copyright line and social links.
 
 == Installation ==
 
@@ -42,24 +42,34 @@ Sbek is a classic WordPress theme for news sites, designed for Khmer and equally
 2. Click Upload Theme, choose the theme zip file, then click Install Now.
 3. Click Activate.
 4. For Khmer dates and admin strings, choose Khmer under Settings > General > Site Language.
-5. Open *Appearance > Sbek Theme* and work through the tabs.
+5. Open *Appearance > Customize*: set the logo under Site Identity, colors and fonts, then the sections under Theme Options.
 6. Under Appearance > Menus, assign menus to *Primary menu* and *Footer links*.
 
 == Frequently Asked Questions ==
 
 = How do I choose which categories appear on the home page? =
 
-In *Appearance > Sbek Theme > Homepage*, give categories a homepage position (1, 2, 3…). Up to six categories are shown, and empty ones are skipped. Without positions, the first top-level categories with posts are shown.
+In *Appearance > Customize > Theme Options > Category blocks*, give categories a homepage position (1, 2, 3…). The same field is on each category's edit screen. Up to six categories are shown, and empty ones are skipped. Without positions, the first top-level categories with posts are shown.
 
 = What fills the breaking-news ticker? =
 
-Posts with the post meta `_sbek_is_breaking` set to 1, published within the time set under *Homepage > Freshness*. Without such posts the ticker is hidden.
+Posts with the post meta `_sbek_is_breaking` set to 1, published within the time set under *Customize > Theme Options > Homepage sections*. Without such posts the ticker is hidden.
 
 = Does the theme collect any data? =
 
 No. The theme stores only its own settings, sets no cookies of its own and loads nothing from other sites: fonts, icons and scripts are all bundled. Comments use WordPress's own comment form.
 
+== Development ==
+
+The stylesheet assets/css/main.css is built with Tailwind CSS from assets/css/src/input.css and shipped unminified. The sources and build steps (npm install, npm run build) are in the public repository: https://github.com/HELMAB/sbek
+
 == Changelog ==
+
+= 1.0.2 - 2026-12-08 =
+* Changed: all settings moved from the Appearance > Sbek Theme page to the Customizer (Colors, Fonts and a Theme Options panel), with a live preview. Saved values are kept.
+* Changed: the Khmer @font-face rules are a separate stylesheet enqueued with wp_enqueue_style() instead of being imported from another stylesheet; the editor styles load it through add_editor_style().
+* Changed: main.css is shipped unminified; its Tailwind sources are in the public repository.
+* Removed: the theme options page, its script, stylesheet and banner image, and the "Reset design" button (each color control has its own Default button).
 
 = 1.0.1 - 2026-11-13 =
 * Fixed: long titles and words wrap instead of overflowing the content area.
@@ -92,7 +102,7 @@ This theme bundles the following third-party resources:
 Tailwind CSS, Copyright (c) Tailwind Labs, Inc.
 License: MIT
 Source: https://tailwindcss.com
-Used for: the base styles and utility classes compiled into assets/css/main.css, admin.css and editor.css.
+Used for: the base styles and utility classes compiled into assets/css/main.css.
 
 Lucide icons, Copyright (c) Lucide Contributors 2022; portions Copyright (c) Cole Bemis 2013-2022 (Feather)
 License: ISC
@@ -124,5 +134,3 @@ Images
 * screenshot.png, Copyright 2026 Hel Mab
   License: GPLv2 or later
   Shows the theme with sample content; the sample images and logo in it were drawn for this theme.
-* assets/images/theme-options-banner.png, Copyright 2026 Hel Mab
-  License: GPLv2 or later

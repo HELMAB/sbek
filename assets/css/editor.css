@@ -2,11 +2,10 @@
  * Block editor styles (add_editor_style() in inc/setup.php): the article
  * body's fonts, size and colors, so posts look in the editor the way they
  * read on the site. WordPress scopes these rules to the editor canvas.
- * The Design settings' variables are added inline (inc/design.php).
- * Build: npm run build:editor → assets/css/editor.css.
+ * The Design settings' variables are added inline (inc/design.php), and
+ * the Khmer @font-face rules come from fonts.css (both are passed to
+ * add_editor_style()). Hand-written, no build step.
  */
-
-@import "./fonts.css";
 
 body {
   color: #222;

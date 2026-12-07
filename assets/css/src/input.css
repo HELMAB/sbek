@@ -12,7 +12,7 @@
 
 @import "tailwindcss" source(none);
 
-/* Scan front-end templates only (admin screens have their own admin.css). */
+/* Scan front-end templates only. */
 @source "../../../*.php";
 @source "../../../template-parts";
 @source "../../../inc/frontend";
@@ -23,7 +23,8 @@
    class `.sticky` would then turn into position: sticky. */
 @source not inline("sticky");
 
-@import "./fonts.css";
+/* The Khmer @font-face rules are a separate stylesheet, assets/css/fonts.css,
+   enqueued before this one (inc/frontend/assets.php). */
 
 /* ─── Design tokens ──────────────────────────────────────────────────────────── */
 
